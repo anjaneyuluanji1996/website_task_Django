@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+</head>
+<body>
+
+<a href="/">Home</a> |
+<a href="/employees/">Employees</a> |
+<a href="/about/">About</a>
+
+<h2>Employee List</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Domain</th>
+    </tr>
+
+    {% for emp in employees %}
+    <tr>
+        <td>{{ emp.id }}</td>
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.domain }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
